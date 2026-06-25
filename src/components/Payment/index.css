@@ -1,0 +1,105 @@
+.payment-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 24px;
+  min-height: 75vh;
+  background-color: #f7fafc;
+}
+
+.payment-heading {
+  font-family: 'Roboto';
+  font-size: 28px;
+  color: #1e293b;
+  margin: 0;
+  margin-bottom: 12px;
+}
+
+.payment-text {
+  font-family: 'Roboto';
+  font-size: 16px;
+  color: #475569;
+  max-width: 580px;
+  text-align: center;
+  margin: 0;
+  margin-bottom: 24px;
+}
+
+.payment-summary {
+  width: 100%;
+  max-width: 460px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0px 4px 16px 0px #7e858e29;
+  margin-bottom: 24px;
+}
+
+.payment-summary-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.payment-summary-label {
+  font-family: 'Roboto';
+  color: #334155;
+  font-size: 16px;
+}
+
+.payment-summary-value {
+  font-family: 'Roboto';
+  color: #0b69ff;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.payment-button {
+  width: 100%;
+  max-width: 460px;
+  background-color: #0b69ff;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 12px 18px;
+  font-family: 'Roboto';
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.payment-button:hover {
+  opacity: 0.9;
+}
+
+.payment-empty-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 75vh;
+  padding: 0 24px;
+}
+
+.payment-empty-heading {
+  font-family: 'Roboto';
+  font-size: 24px;
+  color: #1f2937;
+  margin: 0;
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+.payment-empty-button {
+  background-color: #0b69ff;
+  border: none;
+  border-radius: 6px;
+  color: #ffffff;
+  padding: 12px 22px;
+  cursor: pointer;
+  font-family: 'Roboto';
+  font-size: 16px;
+}
+
+.payment-empty-button:hover {
+  opacity: 0.9;
+}

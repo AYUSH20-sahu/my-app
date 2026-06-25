@@ -1,0 +1,49 @@
+.order-placed-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 75vh;
+  padding: 24px;
+  background-color: #f7fafc;
+}
+
+.order-placed-card {
+  max-width: 520px;
+  width: 100%;
+  background-color: #ffffff;
+  border-radius: 14px;
+  padding: 40px 32px;
+  box-shadow: 0px 4px 16px 0px #7e858e29;
+  text-align: center;
+}
+
+.order-placed-heading {
+  font-family: 'Roboto';
+  font-size: 28px;
+  color: #1e293b;
+  margin: 0;
+  margin-bottom: 12px;
+}
+
+.order-placed-text {
+  font-family: 'Roboto';
+  font-size: 16px;
+  color: #475569;
+  margin: 0;
+  margin-bottom: 28px;
+}
+
+.order-placed-button {
+  background-color: #0b69ff;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 12px 22px;
+  font-family: 'Roboto';
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.order-placed-button:hover {
+  opacity: 0.9;
+}
